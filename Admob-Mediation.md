@@ -63,6 +63,16 @@ After this step, you will obtain an **Ad Unit Id**. Use this to request ads for 
 
 ![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-009.png)
 
+### Create Rewarded ad unit
+
+Create a new ad unit and set up the format as **Rewarded**
+
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-019.png)
+
+After this step, you will obtain an **Ad Unit Id**. Use this to request ads for this placement.
+
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-020.png)
+
 ## Set up Mediation for the app
 
 Head over to the mediation section to set up the adapters for HyBid SDK.
