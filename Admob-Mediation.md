@@ -135,6 +135,12 @@ Custom event for Interstitial:
 net.pubnative.hybid.adapters.admob.mediation.HyBidMediationInterstitialCustomEvent
 ```
 
+Custom event for Rewarded:
+
+``` Java
+net.pubnative.hybid.adapters.admob.mediation.HyBidMediationRewardedVideoCustomEvent
+```
+
 Parameters to set up:
 
 ``` Json
