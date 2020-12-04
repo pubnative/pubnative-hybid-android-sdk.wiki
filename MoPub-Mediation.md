@@ -105,6 +105,12 @@ Custom event for Interstitial:
 net.pubnative.lite.adapters.mopub.mediation.HyBidMediationInterstitialCustomEvent
 ```
 
+Custom event for Rewarded:
+
+``` Java
+net.pubnative.lite.adapters.mopub.mediation.HyBidMediationRewardedVideoCustomEvent
+```
+
 Custom event for Native:
 
 ``` Java
