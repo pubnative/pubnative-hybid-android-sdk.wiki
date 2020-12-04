@@ -11,8 +11,8 @@ To integrate the HyBid SDK follow the instruction in the [integration](https://g
 You also need to import the **Admob Adapters** module from the HyBid SDK:
 
 ``` groovy
-implementation 'net.pubnative:hybid.sdk:2.3.1'
-implementation 'net.pubnative:hybid.adapters.admob:2.3.1'
+implementation 'net.pubnative:hybid.sdk:2.3.2'
+implementation 'net.pubnative:hybid.adapters.admob:2.3.2'
 ```
 
 ## Set up the placements on Admob Dashboard
