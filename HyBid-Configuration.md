@@ -81,16 +81,26 @@ Test mode is disabled by default. To enable test mode, you should use this line 
 ``` Java
 HyBid.setTestMode(true);
 ```
+### Location tracking
+
+If the user has given location permissions, HyBid SDK will use the available user location to provide better targeted ads. 
+This feature is enabled by default, but can be disabled by setting the **setLocationTrackingEnabled** on the HyBid class:
+
+``` Java
+HyBid.setLocationTrackingEnabled(false);
+```
 
 ### Location updates
 
-The SDK refreshes the user location after every ad request if the user has given permission for location tracking. This is done to keep the best accuracy possible. However if the app will do many requests in a short time it might display location updates very often which can be intrusive for some users. 
+The SDK refreshes the user location after every ad request if the user has given permission for location tracking. This is done to keep the best accuracy possible. However if the app will do many requests in a short time it might display location updates very often which can be intrusive for some users.
 
 You can disable this behaviour by setting the **setLocationUpdatesEnabled** on the HyBid class:
 
 ``` Java
 HyBid.setLocationUpdatesEnabled(false);
 ```
+
+Keep in mind that if location tracking is disabled, anything you set in here will have no effect since location tracking will be disabled globally for HyBid SDK
 
 ### Enable COPPA compliance
 
