@@ -100,17 +100,15 @@ public void onDestroy() {
 }
 ```
 
-## Video skip offset
+## Skip offset
 
 The interstitial can display two kinds of ads: html and video. All video ads are considered not skippable unless the advertiser defines a position from which the ad can be skipped.
 
-On HyBid you can set manually a minimum amount of seconds until the video ad can be skipped. If the time defined by the advertiser is higher that the one defined by the developer, then the advertiser one will be used to respect the measurement criteria.
+On HyBid you can set manually a minimum amount of seconds until the video ad can be skipped.
 
 ``` Java
 mInterstitial.setSkipOffset(10); //10 seconds
 ```
-
-Keep in mind that this only applies to video ads.
 
 ***
 **[<- Leaderboard Banners](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Leaderboard-Banners)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Native Ads](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Native)**
