@@ -110,6 +110,14 @@ If your app is intended for children you should enable the [COPPA](https://en.wi
 HyBid.setCoppaEnabled(true);
 ```
 
+### Interstitial skip offset
+
+You can define manually a global minimum amount of seconds until the ad can be skipped for HTML and Video Interstitials.
+
+``` Java
+HyBid.setInterstitialSkipOffset(10); //10 seconds
+```
+
 ### Targeting parameters
 
 You can add extra information to the requests the SDK makes to the ad server. This can result in higher eCPMs and more accurate ads for the users.
