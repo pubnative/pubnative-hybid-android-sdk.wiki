@@ -13,13 +13,13 @@
 * [Rewarded Video](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Rewarded-Video)
 * [Native Ads](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Native)
 
-***Displaying ads with MoPub***
+***Displaying Ads with Header Bidding with MoPub***
 * [Banners](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Banners)
 * [Rectangle Banners](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Rectangle-Banners)
 * [Leaderboard Banners](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Leaderboard-Banners)
 * [Interstitials](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Interstitials)
 
-***Displaying ads with DFP***
+***Displaying Ads with Header Bidding with DFP***
 * [Banners](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Banners)
 * [Rectangle Banners](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Rectangle-Banners)
 * [Interstitials](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Interstitials)
