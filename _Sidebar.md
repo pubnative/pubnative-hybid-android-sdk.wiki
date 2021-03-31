@@ -2,8 +2,8 @@
 
 ***Project setup***
 * [HyBid Configuration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration)
-* [MoPub Configuration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Configuration)
-* [DFP Configuration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Configuration)
+* [MoPub Header Bidding Configuration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Configuration)
+* [DFP Header Bidding Configuration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Configuration)
 
 ***Displaying ads using HyBid***
 * [Banners](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Banners)
