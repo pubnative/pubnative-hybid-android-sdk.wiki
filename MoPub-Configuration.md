@@ -3,7 +3,7 @@
 Detailed instructions on how to install the MoPub Android SDK can be found in the [original repo](https://github.com/mopub/mopub-android-sdk). However for the sake of simplicity you can import MoPub Android SDK using the following lines in your module level **build.gradle** file.
 
 ``` groovy
-implementation('com.mopub:mopub-sdk:5.13.1@aar') {
+implementation('com.mopub:mopub-sdk:5.16.0@aar') {
     transitive = true
 }
 ```
