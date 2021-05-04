@@ -19,7 +19,7 @@ buildscript {
 allprojects {
     repositories {
         // Other dependencies
-        maven { url 'https://dl.bintray.com/pubnative/maven' }
+        maven { url 'https://verve.jfrog.io/artifactory/verve-gradle-release' }
     }
 }
 ```
