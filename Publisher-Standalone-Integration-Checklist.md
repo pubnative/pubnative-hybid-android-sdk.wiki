@@ -13,5 +13,7 @@ All the following points must have been checked out to confirm a successful inte
 - [ ] Check the state of the GDPR or CCPA consent on your app. If you have any 3rd party IAB compliant Consent Management Platform (CMP), our SDK will pick up on the state of the consent string, therefore some data could be anonymised.
 
 ## Integration troubleshooting
+- [ ] No ad views, interstitial or rewarded ads are created before the HyBid SDK has finished initialising.
+- [ ] No ad requests are made before the HyBid SDK has finished initialising.
 - [ ] Use different [log levels](https://github.com/pubnative/pubnative-hybid-android-sdk/blob/main/hybid.demo/src/main/java/net/pubnative/lite/demo/HyBidDemoApplication.java#L86) on the app to see any error messages in the Android Studio Logcat.
 - [ ] Check on Android Studio Profiler or Charles Proxy that the SDK requests are going out without errors. The url looks like **api.pubnative.net**.
