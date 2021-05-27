@@ -1,4 +1,4 @@
-All the following points must have been checked out to confirm a successful MoPub Mediation integration:
+All the following points must have been checked out to confirm a successful MoPub Header Bidding integration:
 
 ## SDK integration and initialisation
 - [ ] Add [gradle dependencies](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration#proguard) for HyBid SDK.
