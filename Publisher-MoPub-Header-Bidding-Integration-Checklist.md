@@ -25,3 +25,7 @@ All the following points must have been checked out to confirm a successful MoPu
 - [ ] Check on Android Studio Profiler or Charles Proxy that the MoPub SDK responses for the ad unit contain the custom event names for HyBid adapters.
 - [ ] Check in Android Studio Logcat that there are no error messages indicating that HyBid custom event classes can't be found.
 - [ ] Check on Android Studio Profiler or Charles Proxy that the SDK requests are going out without errors. The url looks like **api.pubnative.net**.
+- [ ] Check in Android Studio Logcat that there are requests going out to the HyBid API before the MoPub requests go out.
+- [ ] Make sure that you are making ad requests to HyBid using the **RequestManager** and passing the keywords right after in the request to MoPub.
+- [ ] The targeting keywords for HyBid set in MoPub should cover all the possible price ranges. Using the [2 decimal precision](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Banners#request-ad-to-mopub) will reduce the amount of keywords needed.
+- [ ] If you need to build your own keyword format you can follow [this guide](https://docs.google.com/document/d/1uSckeeYpohLEmanReLH3HGkLwIq-Ppz0sePiaGT8dZA/edit?usp=sharing).
