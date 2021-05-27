@@ -10,7 +10,7 @@ All the following points must have been checked out to confirm a successful MoPu
 - [ ] Use the app token provided for the Android integration. Note that an Android token won't work on iOS.
 - [ ] Disable [test mode](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration#test-mode) once the app will go to production.
 - [ ] Setup the line items in MoPub's waterfall according to the [documentation](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Configuration).
-- [ ] Check that the custom event names and params match the ones in the [mediation documentation](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Configuration#create-order-and-line-items-in-mopub-dashboard).
+- [ ] Check that the custom event names and params match the ones in the [header bidding documentation](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Configuration#create-order-and-line-items-in-mopub-dashboard).
 - [ ] Create the targeting keywords starting on the floor price (base eCPM) set for each line item.
 - [ ] Make sure that the line items for HyBid adapter custom events are enabled.
 
