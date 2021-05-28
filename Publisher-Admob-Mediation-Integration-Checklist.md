@@ -1,7 +1,7 @@
 All the following points must have been checked out to confirm a successful Admob Mediation integration:
 
 ## SDK integration and initialisation
-- [ ] Add [gradle dependencies](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration#proguard) for HyBid SDK.
+- [ ] Add [gradle dependencies](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration#install-using-gradle) for HyBid SDK.
 - [ ] Add [Admob adapter](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Admob-Mediation#integrate-hybid-sdk) dependencies for HyBid SDK.
 - [ ] Check in the [release notes](https://github.com/pubnative/pubnative-hybid-android-sdk/releases) that the Admob adapter version is compatible with your app's Admob/GAM version.
 - [ ] Add mandatory [manifest permissions](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration#manifest-permissions).
