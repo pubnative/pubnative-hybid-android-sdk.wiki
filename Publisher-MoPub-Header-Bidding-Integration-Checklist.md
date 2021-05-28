@@ -1,7 +1,7 @@
 All the following points must have been checked out to confirm a successful MoPub Header Bidding integration:
 
 ## SDK integration and initialisation
-- [ ] Add [gradle dependencies](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration#proguard) for HyBid SDK.
+- [ ] Add [gradle dependencies](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration#install-using-gradle) for HyBid SDK.
 - [ ] Include the [MoPub](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration#install-using-gradle) Adapters.
 - [ ] Check in the [release notes](https://github.com/pubnative/pubnative-hybid-android-sdk/releases) that the MoPub adapter version is compatible with your app's MoPub version. There are breaking changes for MoPub 5.10 and older.
 - [ ] Add mandatory [manifest permissions](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration#manifest-permissions).
