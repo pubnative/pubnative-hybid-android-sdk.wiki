@@ -1,7 +1,7 @@
 All the following points must have been checked out to confirm a successful integration:
 
 ## SDK integration and initialisation
-- [ ] Add [gradle dependencies](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration#proguard) for HyBid SDK.
+- [ ] Add [gradle dependencies](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration#install-using-gradle) for HyBid SDK.
 - [ ] Add mandatory [manifest permissions](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration#manifest-permissions).
 - [ ] Add Proguard configuration. [Documentation](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration#proguard).
 - [ ] [Initialise the SDK](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration#sdk-initialisation) and make sure it finishes before making any ad requests.
