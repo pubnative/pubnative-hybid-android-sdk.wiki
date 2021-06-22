@@ -118,6 +118,19 @@ You can define manually a global minimum amount of seconds until the ad can be s
 HyBid.setInterstitialSkipOffset(10); //10 seconds
 ```
 
+### Video ads audio
+
+By default all video ads will start muted. Alternatively you can define the default behaviour for all videos in delivered via HyBid SDK.
+
+```Java
+HyBid.setVideoAudioStatus(AudioState.MUTED);
+```
+
+The audio can have the following three states:
+* DEFAULT (Video start muted or not depending of the current audio settings of the device)
+* ON (Video always starts with audio)
+* MUTED (Video always starts muted)
+
 ### Targeting parameters
 
 You can add extra information to the requests the SDK makes to the ad server. This can result in higher eCPMs and more accurate ads for the users.
