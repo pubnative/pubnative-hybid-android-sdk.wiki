@@ -15,6 +15,9 @@ implementation 'net.pubnative:hybid.sdk:2.5.0'
 implementation 'net.pubnative:hybid.adapters.admob:2.5.0'
 ```
 
+## Code sample
+You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-android-admob-mediation-demo).
+
 ## Set up the placements on Admob Dashboard
 
 To set up the HyBid Adapters in the Admob mediation you need to follow a few steps. 
