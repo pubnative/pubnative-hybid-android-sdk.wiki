@@ -3,6 +3,9 @@ Leaderboard Banners will be rendered using the HyBid SDK.
 Requirements:
 * Ad Zone Id from the PubNative Publisher Dashboard
 
+## Code sample
+You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-android-standalone-demo).
+
 ## Create XML layout
 
 Create a **HyBidLeaderboardAdView** inside your layout file
