@@ -3,6 +3,9 @@ Native ads will be fetched using the HyBid SDK
 Requirements:
 * Ad Zone Id from the PubNative Publisher Dashboard
 
+## Code sample
+You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-android-standalone-demo).
+
 ## Create native ad layout
 
 Create the items in your user interface that will hold the native ad elements.
