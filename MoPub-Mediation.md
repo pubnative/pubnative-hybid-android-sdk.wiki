@@ -15,6 +15,9 @@ implementation 'net.pubnative:hybid.sdk:2.5.0'
 implementation 'net.pubnative:hybid.adapters.mopub:2.5.0'
 ```
 
+## Code sample
+You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-android-mopub-mediation-demo).
+
 ## Set up network on MoPub Dashboard
 
 To set up the HyBid Adapters in the MoPub mediation you need to follow a few steps. 
