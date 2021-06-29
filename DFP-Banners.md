@@ -4,6 +4,9 @@ Requirements:
 * Ad Zone Id from the PubNative Publisher Dashboard
 * DFP Ad Unit Id for the ad placement that you want to request.
 
+## Code sample
+You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-android-dfp-bidding-demo).
+
 ## Creating the ad view
 
 Create a PublisherAdView attribute to hold the reference to the UI element.
