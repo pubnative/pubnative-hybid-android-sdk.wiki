@@ -4,6 +4,9 @@ Requirements:
 * Ad Zone Id from the PubNative Publisher Dashboard
 * MoPub Ad Unit Id for the ad placement that you want to request.
 
+## Code sample
+You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-android-mopub-bidding-demo).
+
 ## Create XML layout
 
 Create a MoPub view inside your layout file.
