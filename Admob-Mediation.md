@@ -154,6 +154,12 @@ Custom event for Rewarded:
 net.pubnative.hybid.adapters.admob.mediation.HyBidMediationRewardedVideoCustomEvent
 ```
 
+Custom event for Native:
+
+``` Java
+net.pubnative.hybid.adapters.admob.mediation.HyBidMediationNativeCustomEvent
+```
+
 Parameters to set up:
 
 ``` Json
