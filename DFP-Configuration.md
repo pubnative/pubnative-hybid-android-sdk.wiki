@@ -18,7 +18,7 @@ allprojects {
 Import the DFP Android SDK using the following line in your module level **build.gradle** file.
 
 ``` groovy
-implementation 'com.google.android.gms:play-services-ads:18.1.1'
+implementation 'com.google.android.gms:play-services-ads:19.7.0'
 ```
 
 ## Create app in DFP Dashboard
