@@ -1,8 +1,8 @@
-To use **HyBid SDK** directly in Admob Mediation you will need to integrate the Google Ads SDK and the Hybid SDK into your app.
+To use **HyBid SDK** directly in Google Ads Manager Mediation you will need to integrate the Google Ads SDK and the Hybid SDK into your app.
 
-## Integrate Admob SDK
+## Integrate Google Ads Manager SDK
 
-To integrate Admob SDK into your app you should follow the instructions in their [website](https://developers.google.com/admob/android/quick-start).
+To integrate Google Ads Manager SDK into your app you should follow the instructions in their [website](https://developers.google.com/ad-manager/mobile-ads-sdk/android/quick-start).
 
 ## Integrate HyBid SDK
 
@@ -15,12 +15,9 @@ implementation 'net.pubnative:hybid.sdk:2.7.0'
 implementation 'net.pubnative:hybid.adapters.admob:2.7.0'
 ```
 
-## Code sample
-You can find a demo app with code samples for this type of integration [here](https://github.com/pubnative/hybid-android-admob-mediation-demo).
+## Set up the placements on Google Ads Manager Dashboard
 
-## Set up the placements on Admob Dashboard
-
-To set up the HyBid Adapters in the Admob mediation you need to follow a few steps. 
+To set up the HyBid Adapters in the GAM mediation you need to follow a few steps. 
 
 If you already have an app and ad units created then you can skip these steps.
 
