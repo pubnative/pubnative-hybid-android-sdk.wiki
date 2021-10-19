@@ -19,7 +19,7 @@ implementation 'net.pubnative:hybid.adapters.admob:2.7.0'
 
 In the **Inventory** section, create a new mobile app that you would like to monetize:
 
-![](https://files.readme.io/340d4cf-Screenshot_2021-03-15_at_13.53.28.png)
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/gam_mediation_1.png)
 
 Share app id for this app with your mobile developer - it would be in the format **ca-app-pub-...~....**
 
@@ -27,7 +27,7 @@ Share app id for this app with your mobile developer - it would be in the format
 
 In the **Inventory** section, create ad unit with relevant size:
 
-![](https://files.readme.io/45b5213-Screenshot_2021-03-15_at_13.57.31.png)
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/gam_mediation_2.png)
 
 Supported sizes are:
 * 320x50
@@ -38,11 +38,11 @@ Supported sizes are:
 
 In the **Ad unit** section, create Mobile application tag:
 
-![](https://files.readme.io/833db72-Screenshot_2021-03-15_at_14.00.02.png)
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/gam_mediation_3.png)
 
 Share the **tag** details with your mobile developer - it would be in the format **/219576711/iOS_320x50_mediatio**n
 
-![](https://files.readme.io/25db11a-Screenshot_2021-03-15_at_14.00.22.png)
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/gam_mediation_4.png)
 
 ## Create a new company and new ad network
 
@@ -53,7 +53,7 @@ For this step, you would need to create first:
 New Ad network (e.g. can be called V-test-adnetwork)
 At this step you might need to create a new Company. You can create AdNetwork -> Choose Other Company -> Enable Mediation:
 
-![](https://files.readme.io/5c555c4-Screenshot_2021-03-15_at_14.03.24.png)
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/gam_mediation_5.png)
 
 ## Create a new yield group
 
@@ -76,15 +76,15 @@ Custom events:
 * Interstitial: net.pubnative.hybid.adapters.admob.mediation.HyBidMediationInterstitialCustomEvent
 * Rewarded ads: net.pubnative.hybid.adapters.admob.mediation.HyBidMediationRewardedVideoCustomEvent
 
-![](https://files.readme.io/40a2dbd-Screenshot_2021-03-15_at_14.09.40.png)
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/gam_mediation_6.png)
 
 Create a **new yield group** and target the mobile app and inventory size:
 
-![](https://files.readme.io/3074834-Screenshot_2021-03-15_at_14.16.47.png)
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/gam_mediation_7.png)
 
 Save **yield group**:
 
-![](https://files.readme.io/ccab378-Screenshot_2021-03-15_at_14.19.09.png)
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/gam_mediation_8.png)
 
 ***
 **[<- Admob Mediation](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Admob-Mediation)**
