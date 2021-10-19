@@ -15,164 +15,77 @@ implementation 'net.pubnative:hybid.sdk:2.7.0'
 implementation 'net.pubnative:hybid.adapters.admob:2.7.0'
 ```
 
-## Set up the placements on Google Ads Manager Dashboard
+## Create a new mobile app
 
-To set up the HyBid Adapters in the GAM mediation you need to follow a few steps. 
+In the **Inventory** section, create a new mobile app that you would like to monetize:
 
-If you already have an app and ad units created then you can skip these steps.
+https://files.readme.io/340d4cf-Screenshot_2021-03-15_at_13.53.28.png
 
-### Create app
+Share app id for this app with your mobile developer - it would be in the format **ca-app-pub-...~....**
 
-Create a new app in the Admob Dashboard
+## Create a new ad unit
 
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-001.png)
+In the **Inventory** section, create ad unit with relevant size:
 
-If your app is published you can look it up using the package name from the Play Store.
+https://files.readme.io/45b5213-Screenshot_2021-03-15_at_13.57.31.png
 
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-002.png)
+Supported sizes are:
+* 320x50
+* 300x250
+* 320x480
 
-Otherwise just enter the basic information on the dialog.
+## Create a new mobile application tag
 
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-003.png)
+In the **Ad unit** section, create Mobile application tag:
 
-Use the app ID you are given to initialize the Admob SDK on the app's *AndroidManifest.xml* file as specified in the documentation.
+https://files.readme.io/833db72-Screenshot_2021-03-15_at_14.00.02.png
 
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-004.png)
+Share the **tag** details with your mobile developer - it would be in the format **/219576711/iOS_320x50_mediatio**n
 
-### Create banner ad unit
+https://files.readme.io/25db11a-Screenshot_2021-03-15_at_14.00.22.png
 
-Create a new ad unit and set up the format as **Banner**
+## Create a new company and new ad network
 
-In Admob, *Banner*, *Medium Rectangle* and *Leaderboard* are all considered Banners. therefore you use the same type of ad unit for all of them and you specify the size on the app following the Admob documentation instructions.
+In the **Delivery** section, go to * Yield Groups and create a new yield group.
 
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-005.png)
+For this step, you would need to create first:
 
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-006.png)
+New Ad network (e.g. can be called V-test-adnetwork)
+At this step you might need to create a new Company. You can create AdNetwork -> Choose Other Company -> Enable Mediation:
 
-After this step, you will obtain an **Ad Unit Id**. Use this to request ads for this placement.
+https://files.readme.io/5c555c4-Screenshot_2021-03-15_at_14.03.24.png
 
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-007.png)
+## Create a new yield group
 
-### Create interstitial ad unit
+Add a **new yield partner**:
 
-Create a new ad unit and set up the format as **Interstitial**
+Choose:
+Yield Partner -> **network** from previous step
+Integration type -> **custom event**
+Status -> **active**
+Default CPM -> setup **CPM** to match waterfall position
+Checkbox **Override dynamic CPM**
+Label -> add a name for reporting
+Class Name -> **net.pubnative.hybid.adapters.admob.mediation.HyBidMediationBannerCustomEvent** (please refer to the mapping table below)
+Parameter -> should be obtained from **account manager** (e.g. { "pn_app_token": "3e98d63843d8437c8d35a05edab557dd","pn_zone_id": "1"}
 
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-008.png)
+Custom events:
+* Banner: net.pubnative.hybid.adapters.admob.mediation.HyBidMediationBannerCustomEvent
+* MRect: net.pubnative.hybid.adapters.admob.mediation.HyBidMediationMRectCustomEvent
+* Tablet Banner (Leaderboard): net.pubnative.hybid.adapters.admob.mediation.HyBidMediationLeaderboardCustomEvent
+* Interstitial: net.pubnative.hybid.adapters.admob.mediation.HyBidMediationInterstitialCustomEvent
+* Rewarded ads: net.pubnative.hybid.adapters.admob.mediation.HyBidMediationRewardedVideoCustomEvent
 
-After this step, you will obtain an **Ad Unit Id**. Use this to request ads for this placement.
+https://files.readme.io/40a2dbd-Screenshot_2021-03-15_at_14.09.40.png
 
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-009.png)
+Create a **new yield group** and target the mobile app and inventory size:
 
-### Create Rewarded ad unit
+https://files.readme.io/3074834-Screenshot_2021-03-15_at_14.16.47.png
 
-Create a new ad unit and set up the format as **Rewarded**
+Save **yield group**:
 
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-019.png)
+https://files.readme.io/ccab378-Screenshot_2021-03-15_at_14.19.09.png
 
-After this step, you will obtain an **Ad Unit Id**. Use this to request ads for this placement.
-
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-020.png)
-
-## Set up Mediation for the app
-
-Head over to the mediation section to set up the adapters for HyBid SDK.
-
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-010.png)
-
-### Create Mediation Group
-
-Create a mediation group for each placement format you want to use *PubNative Admob adapter* in.
-
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-011.png)
-
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-012.png)
-
-### Select ad units
-
-On the Ad units section of the mediation group, click on the *Add ad units* button to start choosing which placements you want to include this mediation group.
-
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-013.png)
-
-### Remove automatic eCPM (optional)
-
-If you want to guarantee that your adapters are going to be called before the Admob network, you should remove the Real Time eCPM and set a price lower than the floor price of your adapters.
-
-***This is not recommended since Admob Network might have higher eCPMs in some cases***
-
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-014.png)
-
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-015.png)
-
-### Create custom event
-
-To create the custom events for the adapters in the mediation group, head over to the *Ad Sources* section and click on the *Add Custom Event* button
-
-Choose a name for the custom event that easily identifies that it's a PubNative adapter.
-
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-016.png)
-
-On the class name, enter the full name of the adapter you want to use, including the package name.
-
-In this example we are setting up the banner adapter. You can see below the full list of adapters per ad format.
-
-On the parameter section, you should add the JSON you can find below the list of adapters. Make sure to use the proper app token and zone id that will serve the specific ad size you will be requesting.
-
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-017.png)
-
-Insert for each format the following custom event names and params:
-
-Custom event for Banner:
-
-``` Java
-net.pubnative.hybid.adapters.admob.mediation.HyBidMediationBannerCustomEvent
-```
-
-Custom event for Medium:
-
-``` Java
-net.pubnative.hybid.adapters.admob.mediation.HyBidMediationMRectCustomEvent
-```
-
-Custom event for Leaderboard:
-
-``` Java
-net.pubnative.hybid.adapters.admob.mediation.HyBidMediationLeaderboardCustomEvent
-```
-
-Custom event for Interstitial:
-
-``` Java
-net.pubnative.hybid.adapters.admob.mediation.HyBidMediationInterstitialCustomEvent
-```
-
-Custom event for Rewarded:
-
-``` Java
-net.pubnative.hybid.adapters.admob.mediation.HyBidMediationRewardedVideoCustomEvent
-```
-
-Custom event for Native:
-
-``` Java
-net.pubnative.hybid.adapters.admob.mediation.HyBidMediationNativeCustomEvent
-```
-
-Parameters to set up:
-
-``` Json
-{
-    "pn_app_token": "<YOUR PUBNATIVE APP TOKEN>",
-    "pn_zone_id": "<YOUR PLACEMENT ZONE ID>"
-}
-```
-
-After setting up your ad sources. you should be able to see the waterfall order for the selected ad units
-
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-018.png)
-
-## Request ads
-
-Ads should be requested using the regular Admob process using the generated **Ad Unit Ids**. You can find the intructions in the Admob [developers page](https://developers.google.com/admob/android/banner).
 
 ***
 **[<- MoPub Mediation](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Mediation)**
