@@ -27,6 +27,7 @@
 ***Mediation***
 * [MoPub](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Mediation)
 * [Admob](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Admob-Mediation)
+* [Google Ads Manager](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/GAM-Mediation)
 
 ***Misc***
 * [GDPR TCF](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/GDPR-TCF-Compliance)
