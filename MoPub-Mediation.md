@@ -120,12 +120,12 @@ Custom event for Native:
 net.pubnative.lite.adapters.mopub.mediation.HyBidMediationNativeCustomEvent
 ```
 
-Parameters to set up:
+Parameters to set up [Example]:
 
 ``` Json
 {
-    "pn_app_token": "<YOUR PUBNATIVE APP TOKEN>",
-    "pn_zone_id": "<YOUR PLACEMENT ZONE ID>"
+    "pn_app_token": "1234567890abcdefghijklmnopqrstuv",
+    "pn_zone_id": "1"
 }
 ```
 
