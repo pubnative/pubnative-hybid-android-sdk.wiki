@@ -177,5 +177,8 @@ After setting up your ad sources. you should be able to see the waterfall order 
 
 Ads should be requested using the regular Admob process using the generated **Ad Unit Ids**. You can find the intructions in the Admob [developers page](https://developers.google.com/admob/android/banner).
 
+## Initialization
+**Please note**: to complete implementation, the HyBid SDK needs to be initialized. Follow the HyBid integration guide and complete [this step](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration#sdk-initialisation). 
+
 ***
 **[<- MoPub Mediation](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Mediation)**
