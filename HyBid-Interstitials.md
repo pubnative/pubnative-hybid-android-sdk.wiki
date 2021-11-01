@@ -110,7 +110,8 @@ The interstitial can display two kinds of ads: html and video. All video ads are
 On HyBid you can set manually a minimum amount of seconds until the video ad can be skipped.
 
 ``` Java
-mInterstitial.setSkipOffset(10); //10 seconds
+mInterstitial.setHtmlSkipOffset(4);   //4 seconds
+mInterstitial.setVideoSkipOffset(10); //10 seconds
 ```
 
 ***
