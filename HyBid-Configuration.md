@@ -112,10 +112,11 @@ HyBid.setCoppaEnabled(true);
 
 ### Interstitial skip offset
 
-You can define manually a global minimum amount of seconds until the ad can be skipped for HTML and Video Interstitials.
+You can define manually a global minimum amount of seconds until the ad can be skipped for HTML and Video Interstitials. These flags are separated HTML and video interstitials can behave on a different way.
 
 ``` Java
-HyBid.setInterstitialSkipOffset(10); //10 seconds
+HyBid.setHtmlInterstitialSkipOffset(2);   //2 seconds
+HyBid.setVideoInterstitialSkipOffset(10); //10 seconds
 ```
 
 ### Video ads audio
