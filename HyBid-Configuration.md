@@ -119,6 +119,18 @@ HyBid.setHtmlInterstitialSkipOffset(2);   //2 seconds
 HyBid.setVideoInterstitialSkipOffset(10); //10 seconds
 ```
 
+### Fullscreen ad clicks
+
+All fullscreen ads (Interstitial and Rewarded) are clickable in any area from the creative by default in the HyBid SDK. The flag **setInterstitialClickBehaviour** can be used to define if the ad should only be clickable on a call to action section.
+
+The following values can be used:
+* InterstitialActionBehaviour.HB_CREATIVE: Default behaviour. Any zone of the creative is clickable
+* InterstitialActionBehaviour.HB_ACTION_BUTTON: Only the call to action section of the ad will be clickable
+
+``` Java
+HyBid.setInterstitialClickBehaviour(InterstitialActionBehaviour.HB_ACTION_BUTTON);
+```
+
 ### Video ads audio
 
 By default all video ads will start muted. Alternatively you can define the default behaviour for all videos in delivered via HyBid SDK.
