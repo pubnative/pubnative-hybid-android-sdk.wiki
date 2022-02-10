@@ -25,45 +25,51 @@ If you already have an app and ad units created then you can skip these steps.
 
 Create a new app in the IronSource Dashboard
 
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-001.png)
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/ironsource-mediation-001.png)
 
 Enter the basic information on the dialog.
 
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-003.png)
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/ironsource-mediation-002.png)
+
+Enable all the formats you want to integrate into your app.
+
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/ironsource-mediation-003.png)
 
 Use the **app key** you are given to initialize the IronSource SDK on the app's main activity as specified in the documentation.
+
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/ironsource-mediation-004.png)
 
 ### Setup Verve mediation network
 
 Select the **SDK Networks** tab on the side menu.
 
-IMAGE
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/ironsource-mediation-005.png)
 
 Select the **Manage Networks** option.
 
-IMAGE
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/ironsource-mediation-006.png)
 
 Click on the **Custom Adapter** button to search for Verve as a network.
 
-IMAGE
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/ironsource-mediation-007.png)
 
 Input the Verve network key: **15ba9be25**
 
-IMAGE
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/ironsource-mediation-008.png)
 
 Once Verve appears as one of the mediation networks configured for your app, use the zone ids you received from your account manager to set up the adapters for each format. You can set up more than one adapter per format.
 
-IMAGE
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/ironsource-mediation-009.png)
+
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/ironsource-mediation-010.png)
 
 ## Setup placements with Verve network
 
 Navigate to the **Ad Units and placements** section on the dashboard.
 
-IMAGE
-
 Create your placements for each format
 
-IMAGE
+![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/ironsource-mediation-011.png)
 
 After creating your placements, you can use the names to request ads.
 
