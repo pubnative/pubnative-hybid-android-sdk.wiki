@@ -23,21 +23,15 @@ If you already have an app and ad units created then you can skip these steps.
 
 ### Create app
 
-Create a new app in the Admob Dashboard
+Create a new app in the IronSource Dashboard
 
 ![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-001.png)
 
-If your app is published you can look it up using the package name from the Play Store.
-
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-002.png)
-
-Otherwise just enter the basic information on the dialog.
+Enter the basic information on the dialog.
 
 ![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-003.png)
 
-Use the app ID you are given to initialize the Admob SDK on the app's *AndroidManifest.xml* file as specified in the documentation.
-
-![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/admob-mediation-004.png)
+Use the **app key** you are given to initialize the IronSource SDK on the app's main activity as specified in the documentation.
 
 ### Create banner ad unit
 
