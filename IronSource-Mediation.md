@@ -33,6 +33,39 @@ Enter the basic information on the dialog.
 
 Use the **app key** you are given to initialize the IronSource SDK on the app's main activity as specified in the documentation.
 
+### Setup Verve mediation network
+
+Select the **SDK Networks** tab on the side menu.
+
+IMAGE
+
+Select the **Manage Networks** option.
+
+IMAGE
+
+Click on the **Custom Adapter** button to search for Verve as a network.
+
+IMAGE
+
+Input the Verve network key: **15ba9be25**
+
+IMAGE
+
+Once Verve appears as one of the mediation networks configured for your app, use the zone ids you received from your account manager to set up the adapters for each format. You can set up more than one adapter per format.
+
+IMAGE
+
+## Setup placements with Verve network
+
+Navigate to the **Ad Units and placements** section on the dashboard.
+
+IMAGE
+
+Create your placements for each format
+
+IMAGE
+
+After creating your placements, you can use the names to request ads.
 
 ## Request ads
 
