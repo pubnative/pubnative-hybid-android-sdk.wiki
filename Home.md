@@ -39,5 +39,5 @@ Displaying ads with DFP:
 
 Advanced setup
 
-* [GDPR compliance](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/GDPR-compliance)
+* [GDPR compliance (deprecated)](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/GDPR-Consent-Management-Platform-(deprecated))
 * [CCPA compliance](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/CCPA-compliance)
