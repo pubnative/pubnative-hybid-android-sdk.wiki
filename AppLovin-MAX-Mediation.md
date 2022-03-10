@@ -66,11 +66,11 @@ This page gives you step-by-step instructions for how you set Verve live as an a
 
 * When you have the Verve AppToken and Zone ID values you need, log in to your MAX account and select [MAX > Manage > Ad Units](https://dash.applovin.com/o/mediation/ad_units/).
 * Click the MAX ad unit placement on which you want to enable Verve.
-* Locate section *Custom Networks & Deals* and unfold *Custom Network (SDK) - Verve HyBid SDK Waterfall Mediation*
-* Enable the *Status* toggle switch
-* For *Placement ID* enter your *Zone ID* value from PubNative Publisher Dashboard
-* For *Custom Parameters* enter the following JSON String: `{"pn_app_token":"YOUR APPTOKEN FROM PUBNATIVE PUBLISHER DASHBOARD"}`
-* For *CPM Price* consult your Verve Account Manager to choose the correct value.
+* Locate section **Custom Networks & Deals** and unfold **Custom Network (SDK) - Verve HyBid SDK Waterfall Mediation**
+* Enable the **Status** toggle switch
+* For **Placement ID** enter your *Zone ID* value from PubNative Publisher Dashboard
+* For **Custom Parameters** enter the following JSON String: `{"pn_app_token":"YOUR APPTOKEN FROM PUBNATIVE PUBLISHER DASHBOARD"}`
+* For **CPM Price** consult your Verve Account Manager to choose the correct value.
 
 *Please note:* Use your actual appToken from PubNative Publisher Dashboard instead of the placeholder text written above. 
 
