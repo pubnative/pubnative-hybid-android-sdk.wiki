@@ -62,6 +62,8 @@ In the MAX Dashboard, select [MAX > Mediation > Manage > Networks](https://dash.
 ![Custom SDK Network Settings](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/applovin-custom-sdk-network-settings.png)
 
 Press Save to create the SDK network.
+This concludes the initial SDK setup. no further changes will be required to your mobile app.
+Please continue with the following steps to setup or change any ad units.
 
 ## Ad Unit Setup for Verve SDK Waterfall Mediation
 This page gives you step-by-step instructions for how you set Verve live as an ad network on the MAX Mediation platform.
@@ -72,9 +74,9 @@ This page gives you step-by-step instructions for how you set Verve live as an a
 
 ### Step 2: Enable Verve SDK network in your MAX Account
 
-* When you have the Verve AppToken and Zone ID values you need, log in to your MAX account and select [MAX > Manage > Ad Units](https://dash.applovin.com/o/mediation/ad_units/).
-* Click the MAX ad unit placement on which you want to enable Verve.
-* Locate section **Custom Networks & Deals** and unfold **Custom Network (SDK) - Verve HyBid SDK Waterfall Mediation**
+1. When you have the Verve AppToken and Zone ID values you need, log in to your MAX account and select [MAX > Manage > Ad Units](https://dash.applovin.com/o/mediation/ad_units/).
+2. Click the MAX ad unit placement on which you want to enable Verve.
+3. Locate section **Custom Networks & Deals** and unfold **Custom Network (SDK) - Verve HyBid SDK Waterfall Mediation**
 * Enable the **Status** toggle switch
 * For **Placement ID** enter your *Zone ID* value from PubNative Publisher Dashboard
 * For **Custom Parameters** enter the following JSON String: `{"pn_app_token":"YOUR APPTOKEN FROM PUBNATIVE PUBLISHER DASHBOARD"}`
