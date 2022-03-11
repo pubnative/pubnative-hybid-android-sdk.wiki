@@ -1,4 +1,12 @@
-AppLovin MAX supports both bidding and waterfall mediation. 
+AppLovin MAX supports both bidding and waterfall mediation with Verve HyBid SDK.
+Currently the following ad formats are supported:
+* Banner
+* MRECT
+* Fullscreen Interstitial (including video)
+* Fullscreen Rewarded Video
+
+Native ad format will be supported in a future release.
+ 
 # Bidding
 For bidding, please follow the official AppLovin documentation.
 1. [AppLovin SDK Integration](https://dash.applovin.com/documentation/mediation/android/getting-started/integration#integration)
