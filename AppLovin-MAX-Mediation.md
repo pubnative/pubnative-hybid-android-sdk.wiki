@@ -6,6 +6,7 @@ Currently the following ad formats are supported:
 * Fullscreen Rewarded Video
 
 Native ad format will be supported in a future release.
+This is the Android integration guide. For iOS please follow our [iOS AppLovin MAX Mediation integration guide](https://github.com/pubnative/pubnative-hybid-ios-sdk/wiki/AppLovin-MAX-Mediation).
  
 # Bidding
 For bidding, please follow the official AppLovin documentation.
@@ -14,7 +15,7 @@ For bidding, please follow the official AppLovin documentation.
 3. [Verve Integration Guide](https://dash.applovin.com/documentation/mediation/android/mediation-setup/verve#verve-integration-guide)
 
 The most recent SDK versions supported by AppLoving MAX bidding mediation are:
-* AppLovin SDK: [11.2.2](https://github.com/AppLovin/AppLovin-MAX-SDK-Android/releases)
+* AppLovin SDK: [11.3.0](https://github.com/AppLovin/AppLovin-MAX-SDK-Android/releases)
 * AppLovin Verve bidding adapter: 2.11.1.2
 * Verve HyBid SDK: [2.11.1](https://github.com/pubnative/pubnative-hybid-android-sdk/releases)
 
@@ -40,7 +41,7 @@ repositories {
 dependencies {
     implementation 'com.applovin:applovin-sdk:+'
     implementation 'com.applovin.mediation:verve-adapter:+' // for bidding mediation
-    implementation 'net.pubnative:hybid.adapters.applovin:2.11.1' // for waterfall mediation
+    implementation 'net.pubnative:hybid.adapters.applovin:2.11.4' // for waterfall mediation
     ⋮
 }
 ```
