@@ -1,8 +1,6 @@
-![Logo](https://github.com/pubnative/pubnative-ios-sdk/blob/master/PNLogo.png)
+![](https://7233653.fs1.hubspotusercontent-na1.net/hubfs/7233653/Media%20Kit/Verve%20Group%20Logo.png)
 
-PubNative is an API-based publisher platform dedicated to native advertising which does not require the integration of a Library.
-
-Through PubNative, publishers can request over 20 parameters to enrich their ads and thereby create any number of combinations for unique and truly native ad units.
+Verve Group's HyBid SDK offers a modular, open-source, function-rich toolbox to help publishers maximize their yield.
 
 ## HyBot - HyBid SDK Integration Helper Bot
 ![HyBot](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/HyBot.png)
