@@ -30,6 +30,10 @@ Displaying ads with GAM (DFP):
 * [Rectangle Banners](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Rectangle-Banners)
 * [Interstitials](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Interstitials)
 
+Displaying ads with AppLovin MAX:
+* [Mediation](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/AppLovin-MAX-Mediation)
+* [In-app Bidding](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/AppLovin-MAX-Mediation#bidding)
+
 Advanced setup
 
 * [GDPR compliance (deprecated)](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/GDPR-Consent-Management-Platform-(deprecated))
