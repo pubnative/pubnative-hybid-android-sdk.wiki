@@ -16,7 +16,6 @@ If you feel that you need a little extra help during your integration process, y
 Setting up the project:
 
 * [HyBid Configuration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration)
-* [MoPub Configuration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Configuration)
 * [DFP Configuration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Configuration)
 
 Displaying ads with HyBid:
@@ -25,13 +24,7 @@ Displaying ads with HyBid:
 * [Rectangle Banners](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Rectangle-Banners)
 * [Interstitials](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Interstitials)
 
-Displaying ads with MoPub:
-
-* [Banners](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Banners)
-* [Rectangle Banners](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Rectangle-Banners)
-* [Interstitials](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Interstitials)
-
-Displaying ads with DFP:
+Displaying ads with GAM (DFP):
 
 * [Banners](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Banners)
 * [Rectangle Banners](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Rectangle-Banners)
