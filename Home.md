@@ -3,7 +3,6 @@
 Verve Group's HyBid SDK offers a modular, open-source, function-rich toolbox to help publishers maximize their yield.
 
 ## HyBot - HyBid SDK Integration Helper Bot
-![HyBot](https://github.com/pubnative/pubnative-hybid-ios-sdk/blob/master/wiki-images/HyBot.png)
 
 If you feel that you need a little extra help during your integration process, you can use our assistant HyBot. HyBot will guide you through the integration steps of HyBid SDK one by one. You can check it [here](https://t.me/HyBid_Integration_Bot).
 
