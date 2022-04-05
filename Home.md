@@ -16,7 +16,7 @@ If you feel that you need a little extra help during your integration process, y
 Setting up the project:
 
 * [HyBid Configuration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration)
-* [DFP Configuration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Configuration)
+* [GAM (DFP) Configuration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Configuration)
 
 Displaying ads with HyBid:
 
