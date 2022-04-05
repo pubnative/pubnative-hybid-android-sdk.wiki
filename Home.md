@@ -2,6 +2,8 @@
 
 Verve Group's HyBid SDK offers a modular, open-source, function-rich toolbox to help publishers maximize their yield.
 
+![](https://7233653.fs1.hubspotusercontent-na1.net/hubfs/7233653/Ad%20formats-1.png)
+
 ## HyBot - HyBid SDK Integration Helper Bot
 
 If you feel that you need a little extra help during your integration process, you can use our assistant HyBot. HyBot will guide you through the integration steps of HyBid SDK one by one. You can check it [here](https://t.me/HyBid_Integration_Bot).
