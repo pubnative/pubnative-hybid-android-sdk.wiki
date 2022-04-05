@@ -2,7 +2,7 @@
 
 ***Project setup***
 * [HyBid Configuration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration)
-* [DFP Header Bidding Configuration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Configuration)
+* [GAM (DFP) Header Bidding Configuration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Configuration)
 
 ***Displaying ads using HyBid***
 * [Banners](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Banners)
@@ -12,7 +12,7 @@
 * [Rewarded Video](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Rewarded-Video)
 * [Native Ads](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Native)
 
-***Displaying Ads with Header Bidding with DFP***
+***Displaying Ads with Header Bidding with GAM (DFP)***
 * [Banners](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Banners)
 * [Rectangle Banners](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Rectangle-Banners)
 * [Interstitials](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Interstitials)
