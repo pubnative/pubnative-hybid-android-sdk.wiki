@@ -70,6 +70,7 @@ If you are using Proguard in your gradle build, you should add these lines to yo
 ```
 -keepattributes Signature
 -keep class net.pubnative.** { *; }
+-keep class com.iab.omid.library.pubnativenet.** { *; }
 ```
 
 ### Test mode
