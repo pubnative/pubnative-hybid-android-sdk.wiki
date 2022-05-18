@@ -28,7 +28,6 @@ Add HyBid SDK, MoPub adapter and DFP Adapter dependencies to the module level **
 
 ``` groovy
 implementation 'net.pubnative:hybid.sdk:2.13.0'
-implementation 'net.pubnative:hybid.adapters.mopub:2.13.0'
 implementation 'net.pubnative:hybid.adapters.dfp:2.13.0'
 ```
 
