@@ -41,7 +41,7 @@ repositories {
 dependencies {
     implementation 'com.applovin:applovin-sdk:+'
     implementation 'com.applovin.mediation:verve-adapter:+' // for bidding mediation
-    implementation 'net.pubnative:hybid.adapters.applovin:2.13.0' // for waterfall mediation
+    implementation 'net.pubnative:hybid.adapters.applovin:2.13.1' // for waterfall mediation
     ⋮
 }
 ```
