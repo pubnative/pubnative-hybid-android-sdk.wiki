@@ -8,7 +8,7 @@ To integrate IronSource SDK into your app you should follow the instructions in 
 
 To integrate the HyBid SDK follow the instruction in the [integration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/HyBid-Configuration) page.
 
-You also need to import the **Admob Adapters** module from the HyBid SDK:
+You also need to import the **IronSource Adapters** module from the HyBid SDK:
 
 ``` groovy
 implementation 'net.pubnative:hybid.sdk:2.12.1'
