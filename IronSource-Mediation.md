@@ -57,7 +57,7 @@ Input the Verve network key: **15ba9be25**
 
 ![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/ironsource-mediation-008.png)
 
-Once Verve appears as one of the mediation networks configured for your app, use the zone ids you received from your account manager to set up the adapters for each format. You can set up more than one adapter per format.
+Once Verve appears as one of the mediation networks configured for your app, use the app token and zone ids you received from your account manager to set up the adapters for each format. You can set up more than one adapter per format.
 
 ![](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Images/ironsource-mediation-009.png)
 
