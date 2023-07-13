@@ -21,6 +21,7 @@
 * [Admob](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/Admob-Mediation)
 * [Google Ads Manager](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/GAM-Mediation)
 * [AppLovin MAX](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/AppLovin-MAX-Mediation)
+* [IronSource](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/IronSource-Mediation)
 
 ***Misc***
 * [GDPR TCF](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/GDPR-TCF-Compliance)
