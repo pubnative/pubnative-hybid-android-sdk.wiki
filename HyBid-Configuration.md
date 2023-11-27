@@ -133,7 +133,7 @@ HyBid.setInterstitialClickBehaviour(InterstitialActionBehaviour.HB_ACTION_BUTTON
 
 ### Video ads audio
 
-By default all video ads will start muted. Alternatively you can define the default behaviour for all videos in delivered via HyBid SDK.
+By default all video ads will start on. Alternatively you can define the default behaviour for all videos in delivered via HyBid SDK.
 
 ```Java
 HyBid.setVideoAudioStatus(AudioState.MUTED);
