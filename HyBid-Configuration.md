@@ -157,4 +157,4 @@ HyBid.setKeywords("sports,racket,tennis");
 ```
 
 ***
-**[-> MoPub Configuration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/MoPub-Configuration)**
+**[-> GAM-DFP Header Bidding Configuration](https://github.com/pubnative/pubnative-hybid-android-sdk/wiki/DFP-Configuration)**
