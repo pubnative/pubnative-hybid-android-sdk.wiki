@@ -1,0 +1,28 @@
+## New version 2.21.0
+
+With this new version, a lot of functions related to ad customisation that were already marked as deprecated, have been deleted. These customisation settings are no longer going to be set within the SDK. In order to give publishers a better control over these settings, they are going to be set by account managers remotely. This means, they can be changed at any time in order to adapt to whatever is needed at any time.
+
+For this reason, the following functions have been removed from the HyBid class:
+- setInterstitialClickBehaviour
+- setCountdownStyle
+- setInterstitialSkipOffset
+- setHtmlInterstitialSkipOffset
+- setVideoInterstitialSkipOffset
+- setEndCardCloseButtonDelay
+- setCloseVideoAfterFinish
+- setMraidExpandEnabled
+- setEndCardEnabled
+- setCloseVideoAfterFinishForRewarded
+
+Also, from the HyBidInterstitialAd class, the following functions have been removed:
+- setSkipOffset
+- setHtmlSkipOffset
+- setVideoSkipOffset
+
+The old PNLite classes have been removed, in favor of the HyBid ones:
+- PNLite -> HyBid
+- PNLiteDFPBannerCustomEvent -> HyBidDFPBannerCustomEvent
+- PNLiteDFPInterstitialCustomEvent -> HyBidDFPInterstitialCustomEvent
+- PNLiteDFPMRectCustomEvent -> HyBidDFPMRectCustomEvent
+- PNLiteDFPLeaderboardCustomEvent -> HyBidDFPLeaderboardCustomEvent
+
