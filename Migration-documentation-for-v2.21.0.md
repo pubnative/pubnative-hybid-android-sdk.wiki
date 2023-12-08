@@ -19,7 +19,7 @@ Also, from the HyBidInterstitialAd class, the following functions have been remo
 - setHtmlSkipOffset
 - setVideoSkipOffset
 
-The old PNLite classes have been removed, in favor of the HyBid ones:
+The old PNLite classes have that were kept for backwards compatibility have been removed. Please use the HyBid ones:
 - PNLite -> HyBid
 - PNLiteDFPBannerCustomEvent -> HyBidDFPBannerCustomEvent
 - PNLiteDFPInterstitialCustomEvent -> HyBidDFPInterstitialCustomEvent
