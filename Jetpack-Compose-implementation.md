@@ -13,6 +13,7 @@ fun AdView(bannerViewModel: BannerViewModel?, adSize: AdSize) {
 Inside the desired screen, the banner should be loaded, passing the intended ZoneId:
 `bannerViewModel?.loadBannerAd("2")`
 (IMPORTANT: Please make sure the ZoneId is the intended one for the AdSize of the placement)
+
 Inside the view model, the banner is held in a variable:
 `private var banner: HyBidAdView? = null`
 
