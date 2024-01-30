@@ -27,8 +27,8 @@ allprojects {
 Add HyBid SDK, MoPub adapter and DFP Adapter dependencies to the module level **build.gradle** file:
 
 ``` groovy
-implementation 'net.pubnative:hybid.sdk:2.20.0'
-implementation 'net.pubnative:hybid.adapters.dfp:2.20.0'
+implementation 'net.pubnative:hybid.sdk:2.21.0'
+implementation 'net.pubnative:hybid.adapters.dfp:2.21.0'
 ```
 
 MoPub and DFP adapters are optional. Just use them if you plan to use HyBid through the mediation of any of these networks.
@@ -108,27 +108,6 @@ If your app is intended for children you should enable the [COPPA](https://en.wi
 
 ``` Java
 HyBid.setCoppaEnabled(true);
-```
-
-### Interstitial skip offset
-
-You can define manually a global minimum amount of seconds until the ad can be skipped for HTML and Video Interstitials. These flags are separated HTML and video interstitials can behave on a different way.
-
-``` Java
-HyBid.setHtmlInterstitialSkipOffset(2);   //2 seconds
-HyBid.setVideoInterstitialSkipOffset(10); //10 seconds
-```
-
-### Fullscreen ad clicks
-
-All fullscreen ads (Interstitial and Rewarded) are clickable in any area from the creative by default in the HyBid SDK. The flag **setInterstitialClickBehaviour** can be used to define if the ad should only be clickable on a call to action section.
-
-The following values can be used:
-* InterstitialActionBehaviour.HB_CREATIVE: Default behaviour. Any zone of the creative is clickable
-* InterstitialActionBehaviour.HB_ACTION_BUTTON: Only the call to action section of the ad will be clickable
-
-``` Java
-HyBid.setInterstitialClickBehaviour(InterstitialActionBehaviour.HB_ACTION_BUTTON);
 ```
 
 ### Video ads audio
