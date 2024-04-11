@@ -27,8 +27,8 @@ allprojects {
 Add HyBid SDK, MoPub adapter and DFP Adapter dependencies to the module level **build.gradle** file:
 
 ``` groovy
-implementation 'net.pubnative:hybid.sdk:2.21.0'
-implementation 'net.pubnative:hybid.adapters.dfp:2.21.0'
+implementation 'net.pubnative:hybid.sdk:2.21.1'
+implementation 'net.pubnative:hybid.adapters.dfp:2.21.1'
 ```
 
 MoPub and DFP adapters are optional. Just use them if you plan to use HyBid through the mediation of any of these networks.
