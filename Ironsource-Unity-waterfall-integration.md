@@ -6,14 +6,14 @@ Once this is done, and the placements are already existing, the following is req
 Add the HyBid SDK and the Ironsource Adapter to your dependencies, within AndroidPackages:
 ```
 <androidPackages>
-    <androidPackage spec="net.pubnative:hybid.sdk:2.21.1">
+    <androidPackage spec="net.pubnative:hybid.sdk:3.0.2">
       <repositories>
         <repository>https://verve.jfrog.io/artifactory/verve-gradle-release</repository>
       </repositories>
     </androidPackage>
 </androidPackages>
 <androidPackages>
-    <androidPackage spec="net.pubnative:hybid.adapters.ironsource:2.21.1">
+    <androidPackage spec="net.pubnative:hybid.adapters.ironsource:3.0.2">
       <repositories>
         <repository>https://verve.jfrog.io/artifactory/verve-gradle-release</repository>
       </repositories>
