@@ -12,7 +12,7 @@ You also need to import the **MoPub Adapters** module from the HyBid SDK:
 
 ``` groovy
 implementation 'net.pubnative:hybid.sdk:3.0.4'
-implementation 'net.pubnative:hybid.adapters.mopub:3.0.4'
+implementation 'net.pubnative:hybid.adapters.mopub:2.9.0'
 ```
 
 ## Code sample
