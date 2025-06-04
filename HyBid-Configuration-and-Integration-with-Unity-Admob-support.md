@@ -63,12 +63,12 @@ Steps
         <repository>https://maven.google.com/</repository>
       </repositories>
     </androidPackage>
-    <androidPackage spec="net.pubnative:hybid.sdk:3.3.0">
+    <androidPackage spec="net.pubnative:hybid.sdk:3.6.0">
 			<repositories>
 				<repository>https://verve.jfrog.io/artifactory/verve-gradle-release/</repository>
 			</repositories>
 		</androidPackage>
-		<androidPackage spec="net.pubnative:hybid.adapters.admob:3.3.0">
+		<androidPackage spec="net.pubnative:hybid.adapters.admob:3.6.0">
 			<repositories>
 				<repository>https://verve.jfrog.io/artifactory/verve-gradle-release/</repository>
 			</repositories>
