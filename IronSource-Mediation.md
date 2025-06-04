@@ -11,8 +11,8 @@ To integrate the HyBid SDK follow the instruction in the [integration](https://g
 You also need to import the **IronSource Adapters** module from the HyBid SDK:
 
 ``` groovy
-implementation 'net.pubnative:hybid.sdk:3.3.0'
-implementation 'net.pubnative:hybid.adapters.ironsource:3.3.0'
+implementation 'net.pubnative:hybid.sdk:3.6.0'
+implementation 'net.pubnative:hybid.adapters.ironsource:3.6.0'
 ```
 
 ## Set up the placements on IronSource Dashboard
