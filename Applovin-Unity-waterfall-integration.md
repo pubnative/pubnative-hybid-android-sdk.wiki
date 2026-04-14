@@ -5,8 +5,8 @@ https://dash.applovin.com/documentation/mediation/unity/getting-started/integrat
 Once this is done, and the placements are already existing, the following is required:
 Add the HyBid SDK and the Applovin Adapter to your dependencies, within AndroidPackages:
 ```
-<androidPackage spec="net.pubnative:hybid.adapters.applovin:3.8.0.0"/>
-<androidPackage spec="net.pubnative:hybid.sdk:3.8.0"/>
+<androidPackage spec="net.pubnative:hybid.adapters.applovin:3.8.1.0"/>
+<androidPackage spec="net.pubnative:hybid.sdk:3.8.1"/>
 <repositories>
     <repository>https://verve.jfrog.io/artifactory/verve-gradle-release</repository>
 </repositories>
